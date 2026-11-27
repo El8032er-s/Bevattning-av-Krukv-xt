@@ -17,7 +17,8 @@ int minSoilMoisture = 200;
 
 dht11 DHT11;
 LiquidCrystal lcd(rs,enable, db4, db5, db6, db7);
-int currentState = 3;
+int currentState = 1;
+int lastBtnState = 1;
 
 /*
 100% mätnade i kranvatten ger ~630
@@ -33,33 +34,66 @@ Testa kod
 void setup() {
   Serial.begin(9600);
   lcd.begin(16, 2);
-  pinMode(displayBtn, INPUT);
+  pinMode(displayBtn, INPUT_PULLUP);
   pinMode(soilPin, INPUT);
   pinMode(grnLedPin, OUTPUT);
   pinMode(redLedPin, OUTPUT);
+
+  Serial.begin(9600);
 }
 void loop() {
-  if (displayBtn == HIGH){
+  int displayBtnState = digitalRead(displayBtn);
+  
+  if (displayBtnState == 0 && lastBtnState == 1){
+    
     if (currentState < 3){
-      currentState += 1
+      currentState += 1;
     }
     else{
       currentState = 1;
     }
+    
   }
-
+  //Serial.println(currentState);
+  lastBtnState = displayBtnState;
+  Serial.println(displayBtnState);
   //Display & innehälls val
 
-  //led indekation
+  switch(currentState){
+    case 1: {
+      printOnDisplay(soilRead(), "Soil Moisture Level (%)");
+    }
+    case 2: {
+      printOnDisplay(airHumidityRead(), "Humidity Level (%)");
+    }
+    case 3: {
+      printOnDisplay(airTempRead(), "Air Temp (c)");
+    }
+  }
 
+  //led indekation
+  if ((0.32) <= soilRead()){
+    digitalWrite(grnLedPin, HIGH);
+    digitalWrite(redLedPin, LOW);
+  } else{
+    digitalWrite(grnLedPin, LOW);
+    digitalWrite(redLedPin, HIGH);
+  }
+
+}
+
+void printOnDisplay(float val, String title){
+    lcd.setCursor(0, 0);
+    lcd.print(title);
+    lcd.setCursor(0, 1);
+    lcd.print((String)val);
 }
 
 
 float soilRead(){
-  int value= analogRead(soilPin);
-  value= value;
-  float soilMoisture = value/maxSoilMoisture;
-  delay(1000);
+  int value = analogRead(soilPin);
+  float soilMoisture = ((float)value/maxSoilMoisture);
+  //delay(1000);
   return soilMoisture;
 }
 
