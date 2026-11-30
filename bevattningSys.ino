@@ -32,53 +32,53 @@ Testa kod
 */
 
 void setup() {
-  Serial.begin(9600);
-  lcd.begin(16, 2);
-  pinMode(displayBtn, INPUT_PULLUP);
-  pinMode(soilPin, INPUT);
-  pinMode(grnLedPin, OUTPUT);
-  pinMode(redLedPin, OUTPUT);
+	Serial.begin(9600);
+	lcd.begin(16, 2);
+	pinMode(displayBtn, INPUT_PULLUP);
+	pinMode(soilPin, INPUT);
+	pinMode(grnLedPin, OUTPUT);
+	pinMode(redLedPin, OUTPUT);
 
-  Serial.begin(9600);
+	Serial.begin(9600);
 }
 void loop() {
-  int displayBtnState = digitalRead(displayBtn);
-  
-  if (displayBtnState == 0 && lastBtnState == 1){
+	int displayBtnState = digitalRead(displayBtn);
+	
+	if (displayBtnState == 0 && lastBtnState == 1){
+		
+		if (currentState < 3){
+		currentState += 1;
+		}
+		else{
+		currentState = 1;
+		}
     
-    if (currentState < 3){
-      currentState += 1;
-    }
-    else{
-      currentState = 1;
-    }
-    
-  }
-  //Serial.println(currentState);
-  lastBtnState = displayBtnState;
-  Serial.println(displayBtnState);
-  //Display & innehälls val
+  	}
+	//Serial.println(currentState);
+	lastBtnState = displayBtnState;
+	Serial.println(displayBtnState);
+	//Display & innehälls val
 
-  switch(currentState){
-    case 1: {
-      printOnDisplay(soilRead(), "Soil (%)");
-    }
-    case 2: {
-      printOnDisplay(airHumidityRead(), "Humidity (%)");
-    }
-    case 3: {
-      printOnDisplay(airTempRead(), "Temp (c)");
-    }
-  }
+	switch(currentState){
+		case 1: {
+		printOnDisplay(soilRead(), "Soil (%)");
+		}
+		case 2: {
+		printOnDisplay(airHumidityRead(), "Humidity (%)");
+		}
+		case 3: {
+		printOnDisplay(airTempRead(), "Temp (c)");
+		}
+	}
 
-  //led indekation
-  if ((0.32) <= soilRead()){
-    digitalWrite(grnLedPin, HIGH);
-    digitalWrite(redLedPin, LOW);
-  } else{
-    digitalWrite(grnLedPin, LOW);
-    digitalWrite(redLedPin, HIGH);
-  }
+	//led indekation
+	if ((0.32) <= soilRead()){
+		digitalWrite(grnLedPin, HIGH);
+		digitalWrite(redLedPin, LOW);
+	} else{
+		digitalWrite(grnLedPin, LOW);
+		digitalWrite(redLedPin, HIGH);
+	}
 
 }
 
@@ -92,20 +92,20 @@ void printOnDisplay(float val, String title){
 
 
 float soilRead(){
-  int value = analogRead(soilPin);
-  float soilMoisture = ((float)value/maxSoilMoisture);
-  //delay(1000);
-  return soilMoisture;
+	int value = analogRead(soilPin);
+	float soilMoisture = ((float)value/maxSoilMoisture);
+	//delay(1000);
+	return soilMoisture;
 }
 
 float airHumidityRead() {
-  int read = DHT11.read(airTempHumidityPin);
-  float value = (float)DHT11.humidity;
-  return value;
+	int read = DHT11.read(airTempHumidityPin);
+	float value = (float)DHT11.humidity;
+	return value;
 }
 
 float airTempRead(){
-  int read = DHT11.read(airTempHumidityPin);
-  float value = (float)DHT11.temperature;
-  return value;
+	int read = DHT11.read(airTempHumidityPin);
+	float value = (float)DHT11.temperature;
+	return value;
 }

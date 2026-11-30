@@ -1,0 +1,241 @@
+[
+  {
+    "added_include_path": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino"
+  },
+  {
+    "added_include_path": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard"
+  },
+  {
+    "compile": {
+      "source_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged",
+      "depfile_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_UNO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "dht11.h"
+  },
+  {
+    "added_include_path": "c:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35"
+  },
+  {
+    "compile": {
+      "source_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged",
+      "depfile_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_UNO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "LiquidCrystal.h"
+  },
+  {
+    "added_include_path": "c:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src"
+  },
+  {
+    "compile": {
+      "source_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged",
+      "depfile_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_UNO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "c:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35\\dht11.cpp",
+      "depfile_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\adidax-dht11-a820a35\\dht11.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_UNO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+        "c:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35\\dht11.cpp",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\adidax-dht11-a820a35\\dht11.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "c:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src\\LiquidCrystal.cpp",
+      "depfile_path": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\LiquidCrystal\\LiquidCrystal.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_UNO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+        "c:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src\\LiquidCrystal.cpp",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\LiquidCrystal\\LiquidCrystal.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  }
+]
