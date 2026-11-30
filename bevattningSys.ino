@@ -61,13 +61,13 @@ void loop() {
 
   switch(currentState){
     case 1: {
-      printOnDisplay(soilRead(), "Soil Moisture Level (%)");
+      printOnDisplay(soilRead(), "Soil (%)");
     }
     case 2: {
-      printOnDisplay(airHumidityRead(), "Humidity Level (%)");
+      printOnDisplay(airHumidityRead(), "Humidity (%)");
     }
     case 3: {
-      printOnDisplay(airTempRead(), "Air Temp (c)");
+      printOnDisplay(airTempRead(), "Temp (c)");
     }
   }
 
@@ -83,6 +83,7 @@ void loop() {
 }
 
 void printOnDisplay(float val, String title){
+    lcd.clear();
     lcd.setCursor(0, 0);
     lcd.print(title);
     lcd.setCursor(0, 1);
