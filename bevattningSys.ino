@@ -20,66 +20,85 @@ LiquidCrystal lcd(rs,enable, db4, db5, db6, db7);
 int currentState = 1;
 int lastBtnState = 1;
 
+float soilMoisture = 0;
+float airHumidity = 0;
+float airTemp = 0;
+
+float previousSoilMoisture = 0;
+float previousAirHumidity = 0;
+float previousAirTemp = 0;
+
 /*
 100% mätnade i kranvatten ger ~630
 100% mätnade i blöt jord ger 580
 Torr jord ger 200
 
 Att Göra
-Lägg till display funktioner
-Lägg till funktion för led (200<m<630)
 Testa kod
 */
 
 void setup() {
-	Serial.begin(9600);
 	lcd.begin(16, 2);
 	pinMode(displayBtn, INPUT_PULLUP);
 	pinMode(soilPin, INPUT);
 	pinMode(grnLedPin, OUTPUT);
 	pinMode(redLedPin, OUTPUT);
-
-	Serial.begin(9600);
 }
 void loop() {
 	int displayBtnState = digitalRead(displayBtn);
 	
 	if (displayBtnState == 0 && lastBtnState == 1){
-		
 		if (currentState < 3){
 		currentState += 1;
 		}
 		else{
 		currentState = 1;
 		}
-    
   	}
-	//Serial.println(currentState);
-	lastBtnState = displayBtnState;
-	Serial.println(displayBtnState);
-	//Display & innehälls val
 
+	lastBtnState = displayBtnState;
+	
+	//Display val
+	displayData(currentState);
+	
+	//led Indication
+	ledIndicator(soilRead());
+}
+
+void displayData(int currentstate){ // egen funktion för bättre läsbarhet
 	switch(currentState){
 		case 1: {
-		printOnDisplay(soilRead(), "Soil (%)");
+			soilMoisture = soilRead();
+			if (soilMoisture != previousSoilMoisture){
+				printOnDisplay(soilMoisture, "Soil (%)");
+			}
+			previousSoilMoisture = soilMoisture;
 		}
 		case 2: {
-		printOnDisplay(airHumidityRead(), "Humidity (%)");
+			airHumidity = airHumidityRead();
+			if (airHumidity != previousAirHumidity){
+				printOnDisplay(airHumidity, "Humidity (%)");
+			}
+			previousAirHumidity = airHumidity;
 		}
 		case 3: {
-		printOnDisplay(airTempRead(), "Temp (c)");
+			airTemp = airTempRead();
+			if (airTemp != previousAirTemp){
+				printOnDisplay(airTemp, "Temp (c)");
+			}
+			previousAirTemp = airTemp;
 		}
 	}
+}
 
-	//led indekation
-	if ((0.32) <= soilRead()){
+void ledIndicator(float soilmoisture){ // egen funktion för bättre läsbarhet
+	if ((float)(minSoilMoisture/maxSoilMoisture) <= soilmoisture){ // Variabler för logik istället för hårdkodning (blir ungefär 200/630 = ~32%)
 		digitalWrite(grnLedPin, HIGH);
 		digitalWrite(redLedPin, LOW);
 	} else{
 		digitalWrite(grnLedPin, LOW);
 		digitalWrite(redLedPin, HIGH);
 	}
-
 }
 
 void printOnDisplay(float val, String title){
