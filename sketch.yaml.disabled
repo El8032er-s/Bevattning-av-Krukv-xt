@@ -1,0 +1,16 @@
+profiles:
+  Arduino-Uno:
+    fqbn: arduino:avr:uno
+    platforms:
+      - platform: arduino:avr (1.8.8)
+    libraries:
+      - dir: C:\Users\epost\Documents\Arduino\libraries\adidax-dht11-a820a35
+      - LiquidCrystal (1.0.7)
+    port: COM4
+    port_config:
+      baudrate: "115200"
+      lineEnding: "\r\n"
+      bits: "8"
+      parity: none
+      stop_bits: one
+default_profile: Arduino-Uno

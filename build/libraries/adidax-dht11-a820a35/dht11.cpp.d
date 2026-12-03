@@ -1,6 +1,6 @@
-c:\Users\epost\Documents\Arduino\bevattningSys\build\libraries\adidax-dht11-a820a35\dht11.cpp.o: \
- c:\Users\epost\Documents\Arduino\libraries\adidax-dht11-a820a35\dht11.cpp \
- c:\Users\epost\Documents\Arduino\libraries\adidax-dht11-a820a35\dht11.h \
+C:\Users\epost\Documents\Arduino\bevattningSys\build\libraries\adidax-dht11-a820a35\dht11.cpp.o: \
+ C:\Users\epost\Documents\Arduino\libraries\adidax-dht11-a820a35\dht11.cpp \
+ C:\Users\epost\Documents\Arduino\libraries\adidax-dht11-a820a35\dht11.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino/Arduino.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino/binary.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino/WCharacter.h \

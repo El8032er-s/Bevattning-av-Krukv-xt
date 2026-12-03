@@ -3,12 +3,12 @@
     {
       "name": "Arduino",
       "includePath": [
-        "c:\\Users\\epost\\Documents\\Arduino\\libraries/**",
+        "C:\\Users\\epost\\Documents\\Arduino\\libraries/**",
         "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys/**",
         "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino/**",
         "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard/**",
-        "c:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35/**",
-        "c:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src/**"
+        "C:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35/**",
+        "C:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src/**"
       ],
       "forcedInclude": [
         "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Arduino.h"
@@ -36,11 +36,11 @@
         "-DARDUINO_ARCH_AVR",
         "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
         "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
-        "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
-        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp",
+        "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+        "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+        "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp",
         "-o",
-        "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.o"
+        "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.o"
       ],
       "defines": [
         "F_CPU=16000000L",

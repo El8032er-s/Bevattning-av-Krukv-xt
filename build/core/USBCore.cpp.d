@@ -1,4 +1,4 @@
-c:\Users\epost\Documents\Arduino\bevattningSys\build\core\USBCore.cpp.o: \
+C:\Users\epost\Documents\Arduino\bevattningSys\build\core\USBCore.cpp.o: \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\USBCore.cpp \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\USBAPI.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\Arduino.h \

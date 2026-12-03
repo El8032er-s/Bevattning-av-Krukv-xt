@@ -1,6 +1,6 @@
 LiquidCrystal.o: \
- c:\Users\epost\Documents\Arduino\libraries\LiquidCrystal\src\LiquidCrystal.cpp \
- c:\Users\epost\Documents\Arduino\libraries\LiquidCrystal\src\LiquidCrystal.h \
+ C:\Users\epost\Documents\Arduino\libraries\LiquidCrystal\src\LiquidCrystal.cpp \
+ C:\Users\epost\Documents\Arduino\libraries\LiquidCrystal\src\LiquidCrystal.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino/Print.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino/WString.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino/Printable.h \

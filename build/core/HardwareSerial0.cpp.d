@@ -1,4 +1,4 @@
-c:\Users\epost\Documents\Arduino\bevattningSys\build\core\HardwareSerial0.cpp.o: \
+C:\Users\epost\Documents\Arduino\bevattningSys\build\core\HardwareSerial0.cpp.o: \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\HardwareSerial0.cpp \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\Arduino.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\binary.h \

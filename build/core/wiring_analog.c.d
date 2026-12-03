@@ -1,4 +1,4 @@
-c:\Users\epost\Documents\Arduino\bevattningSys\build\core\wiring_analog.c.o: \
+C:\Users\epost\Documents\Arduino\bevattningSys\build\core\wiring_analog.c.o: \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\wiring_analog.c \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\wiring_private.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\Arduino.h \

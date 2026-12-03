@@ -1,4 +1,4 @@
-c:\Users\epost\Documents\Arduino\bevattningSys\build\core\Stream.cpp.o: \
+C:\Users\epost\Documents\Arduino\bevattningSys\build\core\Stream.cpp.o: \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\Stream.cpp \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\Arduino.h \
  C:\Users\epost\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8\cores\arduino\binary.h \

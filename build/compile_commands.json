@@ -1,6 +1,6 @@
 [
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -23,16 +23,16 @@
    "-DARDUINO_ARCH_AVR",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
-   "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp",
+   "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+   "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp.o"
   ],
-  "file": "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp"
+  "file": "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\sketch\\bevattningSys.ino.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -55,16 +55,16 @@
    "-DARDUINO_ARCH_AVR",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
-   "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
-   "c:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35\\dht11.cpp",
+   "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+   "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+   "C:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35\\dht11.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\adidax-dht11-a820a35\\dht11.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\adidax-dht11-a820a35\\dht11.cpp.o"
   ],
-  "file": "c:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35\\dht11.cpp"
+  "file": "C:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35\\dht11.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -87,16 +87,16 @@
    "-DARDUINO_ARCH_AVR",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
-   "-Ic:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
-   "c:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src\\LiquidCrystal.cpp",
+   "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\adidax-dht11-a820a35",
+   "-IC:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src",
+   "C:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src\\LiquidCrystal.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\LiquidCrystal\\LiquidCrystal.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\libraries\\LiquidCrystal\\LiquidCrystal.cpp.o"
   ],
-  "file": "c:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src\\LiquidCrystal.cpp"
+  "file": "C:\\Users\\epost\\Documents\\Arduino\\libraries\\LiquidCrystal\\src\\LiquidCrystal.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -121,152 +121,12 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\CDC.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\CDC.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\CDC.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\CDC.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu11",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-MMD",
-   "-flto",
-   "-fno-fat-lto-objects",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.c",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_pulse.c.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.c"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu++11",
-   "-fpermissive",
-   "-fno-exceptions",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-fno-threadsafe-statics",
-   "-Wno-error=narrowing",
-   "-MMD",
-   "-flto",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial1.cpp",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial1.cpp.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial1.cpp"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu++11",
-   "-fpermissive",
-   "-fno-exceptions",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-fno-threadsafe-statics",
-   "-Wno-error=narrowing",
-   "-MMD",
-   "-flto",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\new.cpp",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\new.cpp.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\new.cpp"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-x",
-   "assembler-with-cpp",
-   "-flto",
-   "-MMD",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.S",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_pulse.S.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.S"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu++11",
-   "-fpermissive",
-   "-fno-exceptions",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-fno-threadsafe-statics",
-   "-Wno-error=narrowing",
-   "-MMD",
-   "-flto",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial.cpp",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial.cpp.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial.cpp"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -291,12 +151,12 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial2.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial2.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial2.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial2.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -319,98 +179,14 @@
    "-DARDUINO_ARCH_AVR",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\USBCore.cpp",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\USBCore.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial.cpp.o"
   ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\USBCore.cpp"
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu++11",
-   "-fpermissive",
-   "-fno-exceptions",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-fno-threadsafe-statics",
-   "-Wno-error=narrowing",
-   "-MMD",
-   "-flto",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\abi.cpp",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\abi.cpp.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\abi.cpp"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu11",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-MMD",
-   "-flto",
-   "-fno-fat-lto-objects",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\hooks.c",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\hooks.c.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\hooks.c"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu11",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-MMD",
-   "-flto",
-   "-fno-fat-lto-objects",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WInterrupts.c",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\WInterrupts.c.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WInterrupts.c"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -435,69 +211,12 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\PluggableUSB.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\PluggableUSB.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\PluggableUSB.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\PluggableUSB.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu++11",
-   "-fpermissive",
-   "-fno-exceptions",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-fno-threadsafe-statics",
-   "-Wno-error=narrowing",
-   "-MMD",
-   "-flto",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial0.cpp",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial0.cpp.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial0.cpp"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu11",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-MMD",
-   "-flto",
-   "-fno-fat-lto-objects",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_digital.c",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_digital.c.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_digital.c"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -522,12 +241,42 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial3.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial3.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial3.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial3.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu++11",
+   "-fpermissive",
+   "-fno-exceptions",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-fno-threadsafe-statics",
+   "-Wno-error=narrowing",
+   "-MMD",
+   "-flto",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial0.cpp",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial0.cpp.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial0.cpp"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -552,39 +301,12 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\IPAddress.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\IPAddress.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\IPAddress.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\IPAddress.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu11",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-MMD",
-   "-flto",
-   "-fno-fat-lto-objects",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring.c",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring.c.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring.c"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -607,14 +329,14 @@
    "-DARDUINO_ARCH_AVR",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WString.cpp",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial1.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\WString.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\HardwareSerial1.cpp.o"
   ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WString.cpp"
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial1.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -639,42 +361,12 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Print.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\Print.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\Print.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Print.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu++11",
-   "-fpermissive",
-   "-fno-exceptions",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-fno-threadsafe-statics",
-   "-Wno-error=narrowing",
-   "-MMD",
-   "-flto",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\main.cpp",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\main.cpp.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\main.cpp"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -699,39 +391,12 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Stream.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\Stream.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\Stream.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Stream.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
-  "arguments": [
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
-   "-c",
-   "-g",
-   "-Os",
-   "-w",
-   "-std=gnu11",
-   "-ffunction-sections",
-   "-fdata-sections",
-   "-MMD",
-   "-flto",
-   "-fno-fat-lto-objects",
-   "-mmcu=atmega328p",
-   "-DF_CPU=16000000L",
-   "-DARDUINO=10607",
-   "-DARDUINO_AVR_UNO",
-   "-DARDUINO_ARCH_AVR",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
-   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_analog.c",
-   "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_analog.c.o"
-  ],
-  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_analog.c"
- },
- {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -756,12 +421,69 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Tone.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\Tone.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\Tone.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Tone.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu11",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-MMD",
+   "-flto",
+   "-fno-fat-lto-objects",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WInterrupts.c",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\WInterrupts.c.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WInterrupts.c"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu++11",
+   "-fpermissive",
+   "-fno-exceptions",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-fno-threadsafe-statics",
+   "-Wno-error=narrowing",
+   "-MMD",
+   "-flto",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\USBCore.cpp",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\USBCore.cpp.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\USBCore.cpp"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
    "-c",
@@ -786,12 +508,290 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WMath.cpp",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\WMath.cpp.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\WMath.cpp.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WMath.cpp"
  },
  {
-  "directory": "C:\\Users\\epost\\AppData\\Local\\Programs\\Microsoft VS Code",
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu++11",
+   "-fpermissive",
+   "-fno-exceptions",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-fno-threadsafe-statics",
+   "-Wno-error=narrowing",
+   "-MMD",
+   "-flto",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WString.cpp",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\WString.cpp.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\WString.cpp"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu++11",
+   "-fpermissive",
+   "-fno-exceptions",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-fno-threadsafe-statics",
+   "-Wno-error=narrowing",
+   "-MMD",
+   "-flto",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\abi.cpp",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\abi.cpp.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\abi.cpp"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu11",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-MMD",
+   "-flto",
+   "-fno-fat-lto-objects",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\hooks.c",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\hooks.c.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\hooks.c"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu++11",
+   "-fpermissive",
+   "-fno-exceptions",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-fno-threadsafe-statics",
+   "-Wno-error=narrowing",
+   "-MMD",
+   "-flto",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\main.cpp",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\main.cpp.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\main.cpp"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu++11",
+   "-fpermissive",
+   "-fno-exceptions",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-fno-threadsafe-statics",
+   "-Wno-error=narrowing",
+   "-MMD",
+   "-flto",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\new.cpp",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\new.cpp.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\new.cpp"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu11",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-MMD",
+   "-flto",
+   "-fno-fat-lto-objects",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring.c",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring.c.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring.c"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu11",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-MMD",
+   "-flto",
+   "-fno-fat-lto-objects",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_analog.c",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_analog.c.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_analog.c"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu11",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-MMD",
+   "-flto",
+   "-fno-fat-lto-objects",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_digital.c",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_digital.c.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_digital.c"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-x",
+   "assembler-with-cpp",
+   "-flto",
+   "-MMD",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.S",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_pulse.S.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.S"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
+  "arguments": [
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
+   "-c",
+   "-g",
+   "-Os",
+   "-w",
+   "-std=gnu11",
+   "-ffunction-sections",
+   "-fdata-sections",
+   "-MMD",
+   "-flto",
+   "-fno-fat-lto-objects",
+   "-mmcu=atmega328p",
+   "-DF_CPU=16000000L",
+   "-DARDUINO=10607",
+   "-DARDUINO_AVR_UNO",
+   "-DARDUINO_ARCH_AVR",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+   "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
+   "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.c",
+   "-o",
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_pulse.c.o"
+  ],
+  "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_pulse.c"
+ },
+ {
+  "directory": "C:\\Program Files\\Microsoft VS Code",
   "arguments": [
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc",
    "-c",
@@ -813,7 +813,7 @@
    "-IC:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\standard",
    "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_shift.c",
    "-o",
-   "c:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_shift.c.o"
+   "C:\\Users\\epost\\Documents\\Arduino\\bevattningSys\\build\\core\\wiring_shift.c.o"
   ],
   "file": "C:\\Users\\epost\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\wiring_shift.c"
  }
